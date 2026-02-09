@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Alexa Durfee ❤️</title>
+
+  <!-- Optional: little heart favicon (emoji) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>❤️</text></svg>">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+  <main class="wrap">
+    <div class="card">
+
+      <!-- Step 1 -->
+      <section class="step active">
+        <h1>Alexa Durfee, I love you so much</h1>
+        <p>You are my best friend, my love, my baby mama, my everything</p>
+        <div class="actions">
+          <button class="next">Next →</button>
+        </div>
+      </section>
+
+      <!-- Step 2 -->
+      <section class="step">
+        <h1>The past 41 days have been the best days of my life</h1>
+        <p>You are the girl of my dreams and everyday I am reminded just how lucky I am to have you as my wife</p>
+        <div class="actions">
+          <button class="back">← Back</button>
+          <button class="next">Next →</button>
+        </div>
+      </section>
+
+      <!-- Step 3 -->
+      <section class="step">
+        <h1>I love you the mostest…</h1>
+        <p>And I have one question 👀 hehe</p>
+        <div class="actions">
+          <button class="back">← Back</button>
+          <button class="next">Next →</button>
+        </div>
+      </section>
+
+      <!-- Step 4 (Question) -->
+      <section class="step">
+        <h1>Will you be my Valentine?</h1>
+
+        <div class="valentine-actions">
+          <button id="yesBtn" class="yes">Yes 💘</button>
+          <button id="noBtn" class="no">No</button>
+        </div>
+
+        <div class="actions">
+          <button class="back">← Back</button>
+        </div>
+      </section>
+
+      <!-- Step 5 (Success) -->
+        <section class="step" id="successStep">
+            <h1>YAYYYYY!!! 🎉</h1>
+            <p>Thank you for being my forever Valentine 💖</p>
+
+            <div class="photo-container">
+                <img class="photo" src="alexa.jpg" alt="Us ❤️" onerror="this.style.display='none'"/>
+            </div>
+
+            <p class="small">Love, Ethan</p>
+        </section>
+
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
